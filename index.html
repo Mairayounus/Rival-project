@@ -1,0 +1,1746 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <title>Rival Clone</title>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="images/logodesgn.png" class="logo">
+                <span>Rival</span>
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#About">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Team">Team</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Dropdown</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item">Dropdown1</a></li>
+                            <li><a class="dropdown-item">Dropdown2</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Contact">Contact</a>
+                    </li>
+                </ul>
+
+                <a class="btn launch-btn">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- LEFT TEXT -->
+                <div class="col-lg-6 left-anim">
+                    <p class="small-text">Digital Studio</p>
+
+                    <h1>
+                        Elevate Your Brand <br>
+                        Through Powerful <br>
+                        Digital Craft
+                    </h1>
+
+                    <p class="desc">
+                        Curabitur aliquet quam id dui posuere blandit. Vivamus magna justo, lacinia eget consectetur
+                        sed, convallis at tellus. Nulla porttitor accumsan tincidunt.
+                    </p>
+
+                    <div class="hero-btns">
+                        <a href="#" class="btn launch-btn">Launch Today</a>
+                        <a href="#" class="explore-link">Explore Projects
+                            <span class="arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- RIGHT DESIGN -->
+                <div class="col-lg-6 text-center right-anim">
+                    <img src="images/img1.svg" alt="">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- COUNTER -->
+    <!-- 
+    <div class="container mt-5 counter-box">
+
+        <div class="row text-center">
+            <div class="col-md-4">
+                <h2 class="count" data-target="280">0<span class="symbol">+</span></h2>
+                <p>Campaigns Delivered</p>
+            </div>
+
+            <div class="col-md-4">
+                <h2 class="count" data-target="98">0<span class="symbol">%</span></h2>
+                <p>Retention Rate</p>
+            </div>
+
+            <div class="col-md-4">
+                <h2 class="count" data-target="36">0</h2>
+                <p>Creative Experts</p>
+            </div>
+        </div>
+
+    </div> -->
+
+    <div class="container mt-5 counter-box">
+
+        <div class="row text-center">
+
+            <!-- FIRST -->
+            <div class="col-md-4">
+                <h2 class="count" data-start="250" data-target="280">
+                    250<span class="symbol">+</span>
+                </h2>
+                <p>Campaigns Delivered</p>
+            </div>
+
+            <!-- SECOND -->
+            <div class="col-md-4">
+                <h2 class="count" data-start="60" data-target="98">
+                    60<span class="symbol">%</span>
+                </h2>
+                <p>Retention Rate</p>
+            </div>
+
+            <!-- THIRD -->
+            <div class="col-md-4">
+                <h2 class="count" data-start="0" data-target="36">
+                    0
+                </h2>
+                <p>Creative Experts</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ABOUT Section -->
+
+    <section id="About" class="about-section">
+
+        <!-- ABOUT TITLE -->
+        <div class="section-title animate animate-bottom">
+            <div class="line"></div>
+            <h1>About</h1>
+            <div class="line"></div>
+        </div>
+
+        <p class="subtitle animate animate-bottom">
+            Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+        </p>
+
+
+        <div class="container hero-section">
+            <div class="row align-items-center gx-5">
+
+                <!-- LEFT -->
+                <div class="col-lg-6 text-white animate animate-left">
+
+                    <div class="tag">
+                        <span class="tag-icon">
+                            <i class="bi bi-stars"></i>
+                        </span>
+                        <span class="tag-text">Built for Modern Teams</span>
+                    </div>
+                    <h1 class="fw-bold mt-3 ">
+                        Ship Beautiful Products <br> at Lightning Speed
+                    </h1>
+
+                    <p class="mt-3 styled-para">
+                        Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia
+                        consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+                    </p>
+
+                    <div class="feature-box">
+
+                        <div class="feature">
+                            <div class="icon"><i class="fa-solid fa-bolt"></i></div>
+                            <div class="feature-text">
+                                <b>Instant Deployment</b>
+                                <p>Temporibus autem quibusdam debitis rerum necessitatibus saepe eveniet.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <div class="icon"><i class="fa-solid fa-shield"></i></div>
+                            <div class="feature-text">
+                                <b>Enterprise-Grade Security</b>
+                                <p>Itaque earum rerum hic tenetur a sapiente delectus reiciendis voluptatibus.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <div class="icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <div class="feature-text">
+                                <b>Actionable Analytics</b>
+                                <p>Neque porro quisquam est qui dolorem ipsum quia dolor sit amet adipisci.</p>
+                            </div>
+                        </div>
+                        <div class="hero-btns mt-4">
+
+                            <button class="btn-primary-custom">
+                                Start Free Trial <span class="arrow">→</span>
+                            </button>
+
+                            <button class="btn-watch">
+                                <span class="play-circle">
+                                    <i class="fa-solid fa-play"></i>
+                                </span>
+                                Watch Demo
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- right img -->
+                <div class="col-lg-6 d-flex justify-content-lg-end justify-content-center animate animate-right">
+                    <div class="image-wrapper">
+
+
+                        <!-- IMAGE -->
+                        <div class="image-box">
+                            <!-- TOP MINI BAR -->
+                            <div class="mini-bar">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+
+                            <img src="images/img2.webp" alt="">
+                        </div>
+
+
+
+                        <!-- PROFILE BOX -->
+                        <!-- FLOATING CARD -->
+                        <div class="floating-card left growth-card">
+
+                            <div class="growth-content">
+
+                                <div class="bars">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <div class="growth-text">
+                                    <div class="percent-2">+287%</div>
+                                    <div class="label">Growth Rate</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PROFILE BOX -->
+                        <div class="profile-box">
+
+                            <div class="profile-top">
+
+                                <div class="avatars">
+                                    <img src="images/engrez.jfif">
+                                    <img src="images/engrez2.jfif">
+                                    <img src="images/engrez3.avif">
+                                </div>
+
+                                <div class="percent">+12%</div>
+
+                            </div>
+
+                            <div class="label">
+                                Active users this week
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- NEXT COUNTER -->
+
+    <section class="stats-section">
+        <div class="stats-box">
+
+            <div class="stat animate animate-bottom">
+                <h2>15+</h2>
+                <p>YEARS INNOVATING</p>
+            </div>
+
+            <div class="stat animate animate-bottom">
+                <h2>830+</h2>
+                <p>PRODUCTS LAUNCHED</p>
+            </div>
+
+            <div class="stat animate animate-bottom">
+                <h2>99.9%</h2>
+                <p>UPTIME GUARANTEE</p>
+            </div>
+
+            <div class="stat animate animate-bottom">
+                <h2>4.9/5</h2>
+                <p>CUSTOMER RATING</p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- SERVICE SECTION -->
+
+    <section id="Services" class="services-section py-5">
+        <div class="container">
+
+            <!-- Section Title -->
+            <div class="text-center mb-5 animate animate-left">
+
+                <h2 class="title">Services</h2>
+                <span class="title-line"></span>
+                <p class="section-subtitle">
+                    Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Service 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box animate animate-left">
+                        <div class="service-header">
+                            <span class="number">01</span>
+                            <h4>Brand Identity Design</h4>
+                        </div>
+                        <p>Donec vel sapien augue integer urna vel turpis cursus porta aliquam ligula eget ultricies sed
+                            magna.</p>
+                        <a href="#">Discover more </a>
+                    </div>
+
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box animate animate-left">
+                        <div class="service-header">
+                            <span class="number text-success">02</span>
+                            <h4>UI/UX Design</h4>
+                        </div>
+                        <p>Mauris blandit aliquet elit eget tincidunt nibh pulvinar rutrum tellus pellentesque eu
+                            feugiat.</p>
+                        <a href="#" class="active-link">Discover more </a>
+                    </div>
+
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box animate animate-left">
+                        <div class="service-header">
+                            <span class="number">03</span>
+                            <h4>Web Development</h4>
+                        </div>
+                        <p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae sed
+                            viverra.</p>
+                        <a href="#">Discover more </a>
+                    </div>
+
+                </div>
+
+                <!-- Service 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box animate animate-left">
+                        <div class="service-header">
+                            <span class="number">04</span>
+                            <h4>Mobile App Design</h4>
+                        </div>
+                        <p>Nulla facilisi morbi tempus iaculis urna id volutpat lacus laoreet non curabitur gravida
+                            arcu.</p>
+                        <a href="#">Discover more </a>
+
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box animate animate-left">
+                        <div class="service-header">
+                            <span class="number">05</span>
+                            <h4>Digital Marketing</h4>
+                        </div>
+                        <p>Sed porttitor lectus nibh donec sollicitudin molestie malesuada proin eget tortor risus nunc.
+                        </p>
+                        <a href="#">Discover more </a>
+                    </div>
+
+                </div>
+
+                <!-- Service 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box animate animate-left">
+                        <div class="service-header">
+                            <span class="number">06</span>
+                            <h4>SEO Optimization</h4>
+                        </div>
+                        <p>Curabitur arcu erat accumsan id imperdiet et porttitor at sem pellentesque habitant morbi
+                            tristique.</p>
+                        <a href="#">Discover more </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- READY TO ELEVATE SECTION -->
+
+
+    <section id="Portfolio" class="project-section animate animate-left">
+        <div class="project-container">
+            <div class="project-left">
+                <h1>Ready to elevate your digital presence?</h1>
+                <p>Let's collaborate on your next project and craft something remarkable together.</p>
+            </div>
+
+            <div class="project-right">
+
+                <a href="#" class="project-btn">Start a Project <span class="arrow">→</span></a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PORTFOLIO SECTION -->
+
+    <section class="portfolio-section py-5 ">
+        <div class="container animate animate-left">
+
+
+            <div class="text-center mb-5 animate animate-left">
+                <h2 class="title">Portfolio</h2>
+                <span class="title-line"></span>
+                <p class="section-subtitle">
+                    Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+                </p>
+            </div>
+
+
+            <div class="row align-items-center mb-4">
+
+
+                <div class="col-md-6">
+                    <p class="portfolio-text">
+                        Curated selection of recent projects spanning digital products,
+                        visual identity, and interactive experiences.
+                    </p>
+                </div>
+
+                <div class="col-md-6 text-md-end text-center">
+                    <div class="portfolio-filters">
+                        <button class="active" data-filter="all">All</button>
+                        <button data-filter="web">Web Design</button>
+                        <button data-filter="app">Mobile Apps</button>
+                        <button data-filter="branding">Branding</button>
+                        <button data-filter="ui">UI/UX</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- 1ST CARD -->
+            <div class="row g-4">
+
+                <div class="col-md-6 portfolio-card" data-category="web">
+                    <div class="portfolio-item">
+                        <img src="images/img3.webp" alt="">
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="category">Web Design / <span class="star"> ★ 4.8</span></span>
+
+
+                        <h3 class="title">Digital Innovation Platform</h3>
+
+                        <p class="desc">
+                            Praesent sapien massa, convallis a pellentesque nec, egestas non nisi cras ultricies ligula.
+                        </p>
+
+                        <div class="tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>AWS</span>
+                        </div>
+
+                        <a href="#" class="view-btn">
+                            View project <span class="arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2ND CARD -->
+                <div class="col-md-6 portfolio-card" data-category="app">
+                    <div class="portfolio-item">
+                        <img src="images/img4.webp" alt="">
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="category">Mobile App / ★ 4.9</span>
+
+
+                        <h3 class="title">Intelligent Task Manager</h3>
+
+                        <p class="desc">
+                            Nulla porttitor accumsan tincidunt donec rutrum congue leo eget malesuada vivamus suscipit.
+                        </p>
+
+                        <div class="tags">
+                            <span>Flutter</span>
+                            <span>Firebase</span>
+                            <span>AI</span>
+                        </div>
+
+                        <a href="#" class="view-btn">
+                            View project <span class="arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- 3RD CARD -->
+                <div class="col-md-6  portfolio-card" data-category="branding">
+                    <div class="portfolio-item">
+                        <img src="images/img5.webp" alt="">
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="category">Branding / ★ 5.0</span>
+
+
+                        <h3 class="title">Contemporary Visual Identity</h3>
+
+                        <p class="desc">
+                            Quisque velit nisi pretium ut lacinia in elementum id enim sed porttitor lectus nibh.
+                        </p>
+
+                        <div class="tags">
+                            <span>Illustrator</span>
+                            <span>Figma</span>
+                            <span>Brand</span>
+                        </div>
+
+                        <a href="#" class="view-btn">
+                            View project <span class="arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4TH  CARD -->
+
+                <div class="col-md-6  portfolio-card" data-category="ui"">
+                    <div class=" portfolio-item">
+                    <img src="images/img6.webp" alt="">
+                </div>
+                <div class="portfolio-content">
+                    <span class="category">UI/UX / ★ 4.7</span>
+
+
+                    <h3 class="title">Analytics Dashboard Interface</h3>
+
+                    <p class="desc">
+                        Vivamus magna justo lacinia eget consectetur sed convallis at tellus curabitur non nulla.
+                    </p>
+
+                    <div class="tags">
+                        <span>Figma</span>
+                        <span>Prototyping</span>
+                        <span>UX</span>
+                    </div>
+
+                    <a href="#" class="view-btn">
+                        View project <span class="arrow">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 5TH CARD -->
+            <div class="col-md-6 portfolio-card" data-category="web">
+                <div class="portfolio-item">
+                    <img src="images/img7.webp" alt="">
+                </div>
+                <div class="portfolio-content">
+                    <span class="category">E-commerce / ★ 4.6</span>
+
+
+                    <h3 class="title">Online Retail Experience</h3>
+
+                    <p class="desc">
+                        Donec sollicitudin molestie malesuada sed porttitor lectus nibh nulla quis lorem ut libero.
+                    </p>
+
+                    <div class="tags">
+                        <span>Shopify</span>
+                        <span>React</span>
+                        <span>API</span>
+                    </div>
+
+                    <a href="#" class="view-btn">
+                        View project <span class="arrow">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 6TH CARD -->
+            <div class="col-md-6 portfolio-card" data-category="app"">
+                    <div class=" portfolio-item">
+                <img src="images/img8.webp" alt="">
+            </div>
+            <div class="portfolio-content">
+                <span class="category">Fintech / ★ 4.8</span>
+
+
+                <h3 class="title"> Banking App Reimagined</h3>
+
+                <p class="desc">
+                    Curabitur aliquet quam id dui posuere blandit nulla quis lorem ut libero malesuada feugiat.
+                </p>
+
+                <div class="tags">
+                    <span>Swift</span>
+                    <span>Kotlin</span>
+                    <span>Blockchain</span>
+                </div>
+
+                <a href="#" class="view-btn">
+                    View project <span class="arrow">→</span>
+                </a>
+            </div>
+        </div>
+
+        </div>
+
+        </div>
+
+
+
+    </section>
+
+
+    <!-- HAVE A PROJECT -->
+
+
+    <section class="project-section animate animate-left">
+        <div class="project-container">
+            <div class="project-left">
+                <h1>Have a project in mind?</h1>
+                <p>Let's collaborate and craft something remarkable together.</p>
+            </div>
+
+            <div class="project-right">
+                <a href="#" class="btn-primary">Begin a conversation</a>
+                <a href="#" class="btn-link">Explore all work <span class="arrow">→</span></a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <!-- WHY US SECTION -->
+
+    <section class="why-us py-5">
+        <div class="container text-center">
+
+            <!-- TOP HEADING -->
+            <div class="text-center mb-5 animate animate-left">
+                <h2 class="title">Why Us</h2>
+                <span class="title-line"></span>
+                <p class="section-subtitle">
+                    Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+                </p>
+            </div>
+
+            <!-- CONTENT -->
+            <div class="row align-items-center text-start mt-5 animate animate-left">
+
+                <!-- LEFT TEXT -->
+                <div class="col-lg-6 mb-4 ">
+                    <h1 class="main-heading">What Sets Us Apart From the Rest</h1>
+                    <p class="main-para">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                        pariatur.
+                    </p>
+                </div>
+
+                <!-- RIGHT BUTTON -->
+                <div class="col-lg-6 text-lg-end animate animate-left">
+                    <a href="#" class="btn btn-green">Launch Your Project</a>
+                    <a href="#" class="explores-link">Explore Our Work <span>→</span></a>
+                </div>
+
+            </div>
+
+            <!-- SINGLE BIG CARD -->
+            <div class="stats-card mt-5 animate animate-left">
+                <div class="row g-0 align-items-stretch">
+
+                    <!-- BOX 1 -->
+                    <div class="col-md-4 p-0 stat-box active-box">
+
+                        <div class="icon">
+                            <i class="bi bi-palette"></i>
+                        </div>
+
+                        <div class="stat-content">
+
+                            <!-- TOP LINE -->
+                            <div class="stat-top">
+                                <h3>95<span>%</span></h3>
+                            </div>
+
+                            <!-- TEXT (ICON KO IGNORE KARKE ALIGN HOGA) -->
+                            <div class="stat-bottom">
+                                <h5>Creative Excellence</h5>
+                                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor
+                                    incididunt ut labore.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <!-- BOX 2 -->
+                    <div class="col-md-4 p-0 stat-box active-box ">
+
+                        <div class="icon">
+                            <i class="bi bi-graph-up"></i>
+                        </div>
+
+                        <div class="stat-content">
+
+                            <!-- TOP LINE -->
+                            <div class="stat-top">
+                                <h3>200<span>%</span></h3>
+                            </div>
+
+                            <!-- TEXT (ICON KO IGNORE KARKE ALIGN HOGA) -->
+                            <div class="stat-bottom">
+                                <h5>Proven Results</h5>
+                                <p>Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex
+                                    ea commodo.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- BOX 3 -->
+                    <div class="col-md-4 p-0 stat-box active-box">
+
+                        <div class="icon">
+                            <i class="bi bi-award"></i>
+                        </div>
+
+                        <div class="stat-content">
+
+                            <!-- TOP LINE -->
+                            <div class="stat-top">
+                                <h3>50<span>+</span></h3>
+                            </div>
+
+                            <!-- TEXT (ICON KO IGNORE KARKE ALIGN HOGA) -->
+                            <div class="stat-bottom">
+                                <h5>Industry Accolades</h5>
+                                <p>Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt
+                                    mollit anim.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+    </section>
+
+
+
+
+
+    <!-- why us 2 -->
+
+
+    <section class="about-section-2 animate animate-left">
+
+        <div class="lefter">
+            <img src="images/img9logo.webp">
+        </div>
+
+        <div class="righter">
+
+            <h1>The Pillars Behind Our <br> Approach</h1>
+
+            <div class="itemitem">
+                <span class="number2">01</span>
+                <div class="texter">
+                    <h2>Strategic Vision</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Sed do eiusmod tempor incididunt ut labore et dolore.
+                    </p>
+                </div>
+            </div>
+
+            <div class="itemitem">
+                <span class="number2">02</span>
+                <div class="texter">
+                    <h2>Insight-Led Methodology</h2>
+                    <p>
+                        Ut enim ad minim veniam quis nostrud exercitation ullamco
+                        laboris nisi ut aliquip ex ea commodo consequat.
+                    </p>
+                </div>
+            </div>
+
+            <div class="itemitem">
+                <span class="number2">03</span>
+                <div class="texter">
+                    <h2>Round-the-Clock Assistance</h2>
+                    <p>
+                        Excepteur sint occaecat cupidatat non proident sunt in culpa
+                        qui officia deserunt mollit anim id est laborum.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TERMINOL -->
+
+
+    <section class="testimonial-section animate animate-left">
+        <div class="text-center mb-5 ">
+            <h2 class="title">Testimonials</h2>
+            <span class="title-line"></span>
+            <p class="section-subtitle">
+                Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+            </p>
+        </div>
+        <!-- Slider -->
+        <div class="swiper mySwiper">
+
+            <div class="swiper-wrapper">
+
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <div class="card">
+
+                        <div class="stars">★★★★★</div>
+
+                        <p class="review">
+                            Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.
+                        </p>
+
+                        <div class="user">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+
+                            <div>
+                                <h3>Alexander Chen
+                                    <span class="tick">✔</span>
+                                </h3>
+
+                                <p>Frontend Engineer — InnovateLab</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <div class="card">
+
+                        <div class="stars">★★★★★</div>
+
+                        <p class="review">
+                            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                            pariatur.
+                        </p>
+
+                        <div class="user">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+
+                            <div>
+                                <h3>Rachel Taylor
+                                    <span class="tick">✔</span>
+                                </h3>
+                                <p>Marketing Lead — GrowthCo</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <div class="card">
+
+                        <div class="stars">★★★★★</div>
+
+                        <p class="review">
+                            Excellent service and beautiful design. Highly recommended for modern websites.
+                        </p>
+
+                        <div class="user">
+                            <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="">
+
+                            <div>
+                                <h3>Michael Smith
+                                    <span class="tick">✔</span>
+                                </h3>
+
+                                <p>UI Designer — Pixel Studio</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+            </div>
+
+
+            <!-- Buttons -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- TEAM SECTION -->
+    <section id="Team" class="team-section animate animate-left">
+        <div class="container">
+
+            <!-- Top Heading -->
+            <div class="team-header text-center">
+                <h2>Team</h2>
+                <span class="line"></span>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+            </div>
+
+            <div class="team-content animate animate-left ">
+
+                <!-- LEFT SIDE -->
+                <div class="lefts">
+                    <span class="small-title">Our People</span>
+                    <h2>The Minds Behind Every<br> Project</h2>
+                    <p>
+                        Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit,
+                        sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+                    </p>
+
+                    <div class="stats ">
+                        <div>
+                            <h3>65+</h3>
+                            <p>Professionals</p>
+                        </div>
+                        <div>
+                            <h3>12</h3>
+                            <p>Divisions</p>
+                        </div>
+                        <div>
+                            <h3>20+</h3>
+                            <p>Regions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE -->
+                <div class="right">
+
+                    <div class="member">
+                        <div class="img-box">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg">
+
+                            <div class="overlay">
+                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h4>Olivia Park</h4>
+                        <span>Design Lead</span>
+                    </div>
+
+                    <div class="member">
+                        <div class="img-box">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg">
+                            <div class="overlay">
+                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                            </div>
+                        </div>
+
+
+                        <h4>Nathan Cole</h4>
+                        <span>Engineering Lead</span>
+                    </div>
+
+                    <div class="member">
+                        <div class="img-box">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg">
+
+                            <div class="overlay">
+                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fa-solid fa-globe"></i></a>
+                            </div>
+                        </div>
+
+                        <h4>Priya Sharma</h4>
+                        <span>Brand Strategist</span>
+                    </div>
+
+                    <div class="member">
+                        <div class="img-box">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg">
+
+                            <div class="overlay">
+                                <a href="#"><i class="fa-brands fa-behance"></i></a>
+                                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            </div>
+                        </div>
+
+
+                        <h4>Leo Tanaka</h4>
+                        <span>Creative Director</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- next team scetion -->
+
+    <section class="rvl-team-section animate animate-left">
+        <div class="rvl-container ">
+            <span class="small-title">Leadership</span>
+            <h2 class="rvl-main-heading">Guiding Our Vision</h2>
+
+            <div class="rvl-team-wrapper">
+                <!-- Person 1 -->
+                <div class="rvl-member-card">
+                    <div class="rvl-img-box">
+                        <img src="images/team img.avif" alt="James Rivera">
+                    </div>
+                    <div class="rvl-member-info">
+                        <h3>James Rivera</h3>
+                        <span class="rvl-designation">Growth Director</span>
+                        <p>Neque porro quisquam est qui dolorem ipsum quia dolor sit amet consectetur adipisci.</p>
+                        <div class="rvl-social-links">
+                            <a href="#"><i class="fa-regular fa-envelope"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Person 2 -->
+                <div class="rvl-member-card">
+                    <div class="rvl-img-box">
+                        <img src="images/team img3.jfif" alt="Amanda Brooks">
+                    </div>
+                    <div class="rvl-member-info">
+                        <h3>Amanda Brooks</h3>
+                        <span class="rvl-designation">Chief Executive Officer</span>
+                        <p>Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae.
+                        </p>
+                        <div class="rvl-social-links">
+                            <a href="#"><i class="fa-regular fa-envelope"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Person 3 -->
+                <div class="rvl-member-card">
+                    <div class="rvl-img-box">
+                        <img src="images/teamimgg.webp" alt="Daniel Torres">
+                    </div>
+                    <div class="rvl-member-info">
+                        <h3>Daniel Torres</h3>
+                        <span class="rvl-designation">Chief Technology Officer</span>
+                        <p>Ut enim ad minima veniam quis nostrum exercitationem ullam corporis suscipit laboriosam.</p>
+                        <div class="rvl-social-links">
+                            <a href="#"><i class="fa-regular fa-envelope"></i></a>
+                            <a href="#"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- person 4 -->
+                <div class="rvl-member-card">
+                    <div class="rvl-img-box">
+                        <img src="images/engrez2.jfif" alt="Daniel Torres">
+                    </div>
+                    <div class="rvl-member-info">
+                        <h3>Daniel Torres</h3>
+                        <span class="rvl-designation">Chief Technology Officer</span>
+                        <p>Ut enim ad minima veniam quis nostrum exercitationem ullam corporis suscipit laboriosam.</p>
+                        <div class="rvl-social-links">
+                            <a href="#"><i class="fa-regular fa-envelope"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- person 5 -->
+                <div class="rvl-member-card">
+                    <div class="rvl-img-box">
+                        <img src="images/teamimg33.jfif" alt="Daniel Torres">
+                    </div>
+                    <div class="rvl-member-info">
+                        <h3>Daniel Torres</h3>
+                        <span class="rvl-designation">Chief Technology Officer</span>
+                        <p>Ut enim ad minima veniam quis nostrum exercitationem ullam corporis suscipit laboriosam.</p>
+                        <div class="rvl-social-links">
+                            <a href="#"><i class="fa-regular fa-envelope"></i></a>
+                            <a href="#"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Indicators (Dots) -->
+            <div class="rvl-dots">
+                <span class="rvl-dot active"></span>
+                <span class="rvl-dot"></span>
+                <span class="rvl-dot"></span>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="cta-section animate animate-left">
+
+        <div class="cta-box">
+
+            <div class="cta-icon">
+                ↗
+            </div>
+
+            <div class="cta-content">
+                <h2>Shape the Future With Us</h2>
+                <p>
+                    Itaque earum rerum hic tenetur a sapiente delectus ut aut
+                    reiciendis voluptatibus maiores alias perferendis doloribus.
+                </p>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="#" class="btning-green">
+                    Explore Opportunities
+                </a>
+
+                <a href="#" class="btning-link">
+                    Discover Our Values <span>→</span>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+    <!-- CONTACT SECTION -->
+
+
+
+    <section id="Contact" class="contact-section animate animate-left">
+        <div class="text-center mb-5 ">
+            <h2 class="title">Contact</h2>
+            <span class="title-line"></span>
+            <p class="section-subtitle">
+                Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+            </p>
+        </div>
+        <div class="container">
+            <div class="row g-5 align-items-start">
+
+                <!-- LEFT SIDE -->
+                <div class="col-md-6 text-white left-side">
+                    <span class="small-title">Get in touch</span>
+                    <h1>We'd love to hear about your next project</h1>
+                    <p class="mt-3 bss">
+                        Curabitur aliquet quam id dui posuere blandit. Nulla quis lorem ut libero malesuada feugiat
+                        proin eget tortor risus vivamus magna justo.
+                    </p>
+
+                    <div class="contact-box mt-5">
+
+                        <div class="left-info">
+                            <i class="fa-regular fa-envelope icon"></i>
+                            <div>
+                                <small>Drop us a line</small>
+                                <h6>reach@example.com</h6>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </div>
+
+                    <div class="contact-box">
+                        <div class="left-info">
+                            <i class="fa-solid fa-phone icon"></i>
+                            <div>
+                                <small>Give us a ring</small>
+                                <h6>+1 (555) 720-4831</h6>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </div>
+
+                    <div class="contact-box">
+                        <div class="left-info">
+                            <i class="fa-solid fa-location-dot icon"></i>
+                            <div>
+                                <small>Come say hello</small>
+                                <h6>2917 Maple Avenue, Austin, TX</h6>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </div>
+                    <!-- STATS -->
+                    <div class="states-wrapper">
+                        <div class="contact-stats">
+
+                            <div class="statss-box">
+                                <h2>12h</h2>
+                                <p>Avg. Reply Time</p>
+                            </div>
+
+                            <div class="statss-box">
+                                <h2>97%</h2>
+                                <p>Happy Clients</p>
+                            </div>
+
+                            <div class="statss-box">
+                                <h2>230+</h2>
+                                <p>Completed Works</p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- FOLLOW -->
+                    <div class="follow-box animate animate-left">
+
+                        <h5>Follow us</h5>
+
+                        <div class="social-icons">
+
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+
+                            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+                            <a href="#"><i class="fa-brands fa-github"></i></a>
+
+                            <a href="#"><i class="fa-brands fa-discord"></i></a>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE -->
+                <div class="col-md-6 right-form animate animate-left">
+                    <h3>Start a conversation</h3>
+                    <p class="bss">Pellentesque in ipsum id orci porta dapibus. Quisque velit nisi pretium ut lacinia in
+                        elementum.</p>
+
+
+                    <form>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label>Your Name</label>
+                                <input type="text" class="form-control" placeholder="Jane Doe">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label>Email Address</label>
+                                <input type="email" class="form-control" placeholder="jane@example.com">
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Subject</label>
+                            <input type="text" class="form-control" placeholder="Project inquiry">
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Your Message</label>
+                            <textarea class="form-control" rows="5" placeholder="Share details..."></textarea>
+                        </div>
+                        <button class="btn btn-submit">
+                            Submit Inquiry
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer-section animate animate-left">
+
+        <div class="container">
+
+            <div class="row gy-5">
+
+                <!-- COL 1 -->
+                <div class="col-lg-4 col-md-6">
+
+                    <h2 class="footer-logo">Rival</h2>
+
+                    <p class="footer-address">
+                        A108 Adam Street <br>
+                        New York, NY 535022
+                    </p>
+
+                    <p class="footer-contact">
+                        <strong>Phone:</strong> +1 5589 55488 55
+                    </p>
+
+                    <p class="footer-contact">
+                        <strong>Email:</strong> info@example.com
+                    </p>
+
+                </div>
+
+                <!-- COL 2 -->
+                <div class="col-lg-2 col-md-6">
+
+                    <h4>Useful Links</h4>
+
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Terms of service</a></li>
+                        <li><a href="#">Privacy policy</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- COL 3 -->
+                <div class="col-lg-2 col-md-6">
+
+                    <h4>Our Services</h4>
+
+                    <ul>
+                        <li><a href="#">Web Design</a></li>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Product Management</a></li>
+                        <li><a href="#">Marketing</a></li>
+                        <li><a href="#">Graphic Design</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- COL 4 -->
+                <div class="col-lg-2 col-md-6">
+
+                    <h4>Hic solutasetp</h4>
+
+                    <ul>
+                        <li><a href="#">Molestiae accusamus iure</a></li>
+                        <li><a href="#">Excepturi dignissimos</a></li>
+                        <li><a href="#">Suscipit distinctio</a></li>
+                        <li><a href="#">Dilecta</a></li>
+                        <li><a href="#">Sit quas consectetur</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- COL 5 -->
+                <div class="col-lg-2 col-md-6">
+
+                    <h4>Nobis illum</h4>
+
+                    <ul>
+                        <li><a href="#">Ipsam </a></li>
+                        <li><a href="#">Laudantium dolorum</a></li>
+                        <li><a href="#">Dinera</a></li>
+                        <li><a href="#">Trodelas</a></li>
+                        <li><a href="#">Flexo</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-flex">
+                <div class="copyright-text">
+                    <p>
+                        © Copyright <strong>MyWebsite</strong>.
+                        All Rights Reserved
+                    </p>
+
+                    <span>
+                        Designed by <span class="designer-name">Maira Younus</span>
+                    </span>
+
+                </div>
+                <div class="bottom-icons">
+
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+    <!-- SCROLL TO TOP BUTTON -->
+    <a href="#" class="scroll-top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            /* ===== COUNTER ===== */
+
+            const counters = document.querySelectorAll(".count");
+
+            const counterObserver = new IntersectionObserver((entries) => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        const counter = entry.target;
+
+                        let start = +counter.getAttribute("data-start");
+                        let target = +counter.getAttribute("data-target");
+
+                        let symbolElement = counter.querySelector(".symbol");
+                        let symbol = symbolElement
+                            ? symbolElement.innerText
+                            : "";
+
+                        let current = start;
+
+
+                        let duration = 1000;
+                        let increment = (target - start) / (duration / 30);
+
+                        function updateCount() {
+
+                            current += increment;
+
+                            if (current < target) {
+
+                                counter.innerHTML =
+                                    `${Math.floor(current)}<span class="symbol">${symbol}</span>`;
+
+                                setTimeout(updateCount, 30);
+
+                            } else {
+
+                                counter.innerHTML =
+                                    `${target}<span class="symbol">${symbol}</span>`;
+                            }
+                        }
+
+                        updateCount();
+
+
+                        counterObserver.unobserve(counter);
+                    }
+
+                });
+
+            }, {
+                threshold: 0.5
+            });
+
+            counters.forEach(counter => {
+                counterObserver.observe(counter);
+            });
+
+
+
+            /* ===== SMOOTH SCROLL ANIMATION ===== */
+
+            const animatedElements = document.querySelectorAll(
+                ".animate, .counter-box, .stat, .service-box, .portfolio-card, .member, .rvl-member-card, .contact-box, .statss-box"
+            );
+
+            const observer = new IntersectionObserver((entries) => {
+
+                entries.forEach((entry, index) => {
+
+                    if (entry.isIntersecting) {
+
+                        setTimeout(() => {
+                            entry.target.classList.add("show");
+                        }, index * 120);
+
+                    }
+
+                });
+
+            }, {
+                threshold: 0.08,
+                rootMargin: "0px 0px -40px 0px"
+            });
+
+            animatedElements.forEach(el => observer.observe(el));
+
+
+
+            /* ===== PORTFOLIO FILTER ===== */
+            const buttons = document.querySelectorAll(".portfolio-filters button");
+            const cards = document.querySelectorAll(".portfolio-card");
+
+            buttons.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const filter = btn.getAttribute("data-filter");
+
+                    cards.forEach(card => {
+                        if (filter === "all" || card.dataset.category === filter) {
+                            card.style.display = "block";
+                        } else {
+                            card.style.display = "none";
+                        }
+                    });
+                });
+            });
+
+            /* ===== SWIPER ===== */
+            var swiper = new Swiper(".mySwiper", {
+                slidesPerView: 2,
+                spaceBetween: 30,
+                loop: true,
+                autoplay: {
+                    delay: 3000,
+                    disableOnInteraction: false,
+                },
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+                breakpoints: {
+                    0: { slidesPerView: 1 },
+                    768: { slidesPerView: 2 }
+                }
+            });
+
+            /* ===== TEAM SLIDER (FIXED) ===== */
+            const wrapper = document.querySelector(".rvl-team-wrapper");
+            const teamCards = document.querySelectorAll(".rvl-member-card");
+            const dots = document.querySelectorAll(".rvl-dot");
+
+            if (!wrapper || teamCards.length === 0) return;
+
+            let index = 0;
+            const visibleCards = 3;
+
+            // clone first 3 cards for smooth infinite effect
+            for (let i = 0; i < visibleCards; i++) {
+                let clone = teamCards[i].cloneNode(true);
+                wrapper.appendChild(clone);
+            }
+
+            function updateSlider(i) {
+                const cardWidth = teamCards[0].offsetWidth + 25;
+
+                wrapper.style.transition = "transform 0.6s ease-in-out";
+                wrapper.style.transform = `translateX(-${cardWidth * i}px)`;
+
+                dots.forEach(dot => dot.classList.remove("active"));
+                if (dots[i]) dots[i].classList.add("active");
+            }
+
+            // dots click
+            dots.forEach((dot, i) => {
+                dot.addEventListener("click", () => {
+                    index = i;
+                    updateSlider(index);
+                });
+            });
+
+            // AUTO FORWARD ONLY (NO REVERSE FEEL)
+            setInterval(() => {
+                index++;
+
+                const cardWidth = teamCards[0].offsetWidth + 25;
+
+                wrapper.style.transition = "transform 0.6s ease-in-out";
+                wrapper.style.transform = `translateX(-${cardWidth * index}px)`;
+
+                dots.forEach(dot => dot.classList.remove("active"));
+                if (dots[index % dots.length]) dots[index % dots.length].classList.add("active");
+
+                // smooth reset (invisible jump fix)
+                if (index === teamCards.length) {
+                    setTimeout(() => {
+                        wrapper.style.transition = "none";
+                        index = 0;
+                        wrapper.style.transform = "translateX(0px)";
+                    }, 600);
+                }
+
+            }, 3000);
+
+
+        });
+
+
+
+        let wrapper = document.querySelector(".rvl-team-wrapper");
+        let cards = document.querySelectorAll(".rvl-member-card");
+
+        let index = 0;
+
+        function nextSlide() {
+            let cardWidth = cards[0].offsetWidth + 25; // gap included
+            if (index < cards.length - 1) {
+                index++;
+                wrapper.style.transform = `translateX(-${index * cardWidth}px)`;
+            }
+        }
+
+        function prevSlide() {
+            let cardWidth = cards[0].offsetWidth + 25;
+            if (index > 0) {
+                index--;
+                wrapper.style.transform = `translateX(-${index * cardWidth}px)`;
+            }
+        }
+
+
+
+        /* =========================================
+           SCROLL TO TOP
+        ========================================= */
+
+        const scrollTopBtn = document.querySelector(".scroll-top");
+
+        window.addEventListener("scroll", () => {
+
+            if (window.scrollY > 300) {
+                scrollTopBtn.classList.add("active");
+            }
+
+            else {
+                scrollTopBtn.classList.remove("active");
+            }
+
+        });
+    </script>
+
+
+
+
+
+
+
+</body>
+
+</html>
